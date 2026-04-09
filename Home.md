@@ -1,7 +1,7 @@
 # JavaScript 기본기 학습 로드맵
  
-> FE 개발자를 위한 JavaScript 핵심 기본기 커리큘럼
-> 총 예상 기간: 10~14주
+> FE 개발자를 위한 JavaScript 근본을 다지기 프로젝트
+
  
 ## 목차:
  - [1단계: 언어의 뼈대](https://github.com/burningddol/JS-Study---/wiki/1%EB%8B%A8%EA%B3%84:-%EC%96%B8%EC%96%B4%EC%9D%98-%EB%BC%88%EB%8C%80)
